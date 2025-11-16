@@ -1,0 +1,10 @@
+{
+  "resources": [
+    {
+      "id": "previous",
+      "name": "Previous Papers",
+      "type": "list",
+      "items": []
+    }
+  ]
+}
